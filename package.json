@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": "26.x"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "next dev",
@@ -14,7 +14,7 @@
   "dependencies": {
     "framer-motion": "^11.2.10",
     "lucide-react": "^0.460.0",
-    "next": "14.2.4",
+    "next": "14.2.35",
     "nodemailer": "^6.9.14",
     "react": "^18",
     "react-dom": "^18"
