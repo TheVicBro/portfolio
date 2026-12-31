@@ -8,40 +8,57 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
-      },
-      fontSize: {
-        '2.5xl': '1.6rem',
-        '4.5xl': '2.5rem',
-        '8.5xl': '7rem',
-        '9xl': '9rem',
-        '10xl': '10rem',
-        '11xl': '11rem',
-        '12xl': '12rem',
-        '13xl': '13rem',
+      fontFamily: {
+        display: [
+          "var(--font-display)",
+          "var(--font-inter)",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "sans-serif",
+        ],
+        sans: [
+          "var(--font-inter)",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "SF Pro Display",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif",
+        ],
+        mono: [
+          "var(--font-mono)",
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Monaco",
+          "Consolas",
+          "monospace",
+        ],
       },
       colors: {
-        'skyblue': '#0D99FF',
-        'lightblack': '#3D3D3D',
-        'background': '#E6E6E6',
+        canvas: "#FBFBFC",
+        stage: "#ECECEE",
+        silver: "#EFEFF1",
+        obsidian: "#08090A",
+        graphite: "#0E0F12",
+        surface: "#15161A",
+        ink: "#0B0B0C",
+        muted: "#66666E",
+        subtle: "#86868E",
+        accent: "#0071E3",
+        "accent-dark": "#3291FF",
       },
-      height: {
-        '88' : '22rem',
-        '112': '28rem',
-        '128': '32rem',
-        '144': '36rem',
-        '160': '40rem',
-      },
-      screens: {
-        '3xl': '1600px',
-        '4xl': '1920px',
-        '5xl': '2560px',
+      boxShadow: {
+        studio: "0 30px 80px -24px rgba(0, 0, 0, 0.22)",
+        curtain: "0 -40px 100px rgba(0, 0, 0, 0.48)",
+        "liquid-light":
+          "0 16.5px 36px rgba(0, 0, 0, 0.08), 0 26.4px 55.9px rgba(0, 0, 0, 0.08)",
+        "liquid-dark":
+          "0 18px 42px rgba(0, 0, 0, 0.45), 0 2px 10px rgba(0, 0, 0, 0.35)",
       },
     },
   },
   plugins: [],
 };
+
 export default config;
